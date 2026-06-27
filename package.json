@@ -1,0 +1,37 @@
+{
+  "name": "opencode-proxy",
+  "version": "1.0.0",
+  "description": "OpenAI-compatible API proxy for OpenCode Zen models — protocol translation with streaming, tool calls, and reasoning support.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "openai",
+    "openai-compatible",
+    "proxy",
+    "api-proxy",
+    "opencode",
+    "llm",
+    "streaming",
+    "tool-calls"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/weimeng8888/opencode-proxy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/weimeng8888/opencode-proxy/issues"
+  },
+  "homepage": "https://github.com/weimeng8888/opencode-proxy#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

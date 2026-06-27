@@ -1,0 +1,17 @@
+services:
+  opencode-proxy:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: opencode-proxy
+    container_name: opencode-proxy
+    restart: unless-stopped
+    ports:
+      # host:container — change the host port via PROXY_PORT in your .env
+      - "${PROXY_PORT:-3000}:3000"
+    env_file:
+      - .env
+    environment:
+      # Container always listens on 3000; the host mapping above exposes it.
+      PROXY_PORT: "3000"
+      UPSTREAM_URL: "https://opencode.ai/zen/v1"
